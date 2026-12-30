@@ -555,6 +555,7 @@ html[data-lang="zh"] [data-i18n="en"] { display: none !important; }
 .card-span-7 { grid-column: span 7; }
 .card-span-5 { grid-column: span 5; }
 .card-span-6 { grid-column: span 6; }
+.card-span-4 { grid-column: span 4; }
 
 .card-icon {
   width: 40px;
@@ -1060,7 +1061,8 @@ a.list-row:hover {
   }
   .card-span-7,
   .card-span-5,
-  .card-span-6 {
+  .card-span-6,
+  .card-span-4 {
     grid-column: span 12;
   }
   .card-split {
