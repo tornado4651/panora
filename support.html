@@ -1,108 +1,174 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="zh-Hans" data-lang="zh">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Panora — Support / 技术支持</title>
-  <style>
-    :root {
-      --bg: #f6f7f5;
-      --card: #ffffff;
-      --text: #1c1f1d;
-      --muted: #5c6660;
-      --accent: #2f6f4e;
-      --border: rgba(28, 31, 29, 0.08);
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f1210;
-        --card: #181c19;
-        --text: #eef1ef;
-        --muted: #9aa59e;
-        --accent: #68b88c;
-        --border: rgba(255, 255, 255, 0.08);
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.75;
-      padding: 40px 20px;
-    }
-    main {
-      max-width: 760px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 40px 36px;
-      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.04);
-    }
-    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
-    .subtitle { color: var(--muted); font-size: 15px; margin-bottom: 28px; }
-    h2 { font-size: 18px; margin-top: 28px; margin-bottom: 10px; color: var(--accent); }
-    .contact-box {
-      padding: 18px 20px;
-      border-radius: 14px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      margin: 16px 0;
-    }
-    p, li { font-size: 15px; }
-    ul { padding-left: 20px; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .divider { border: 0; border-top: 1px dashed var(--border); margin: 36px 0; }
-    footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Panora — 技术支持 / Support</title>
+  <link rel="icon" type="image/png" href="./assets/icon-light.png" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="./index.html" aria-label="Panora Home">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/icon-dark.png" />
+          <img class="brand-icon" src="./assets/icon-light.png" alt="" width="32" height="32" />
+        </picture>
+        <span>Panora</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="./index.html#features">
+          <span data-i18n="zh">核心特性</span>
+          <span data-i18n="en">Features</span>
+        </a>
+        <a class="nav-link" href="./index.html#devices">
+          <span data-i18n="zh">多端实机</span>
+          <span data-i18n="en">Devices</span>
+        </a>
+        <a class="nav-link" href="./support.html" aria-current="page">
+          <span data-i18n="zh">技术支持</span>
+          <span data-i18n="en">Support</span>
+        </a>
+        <a class="nav-link" href="./privacy.html">
+          <span data-i18n="zh">隐私政策</span>
+          <span data-i18n="en">Privacy</span>
+        </a>
+      </nav>
+
+      <div class="segmented" role="group" aria-label="Language">
+        <button class="segment-btn" type="button" data-lang-btn="zh" aria-pressed="true">中文</button>
+        <button class="segment-btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
   <main>
-    <h1>Panora 技术支持 · Support</h1>
-    <p class="subtitle">极简 Markdown 空间编辑器与长文大纲阅读工具 · Minimalist Markdown Space Editor &amp; Reader</p>
-
-    <section lang="zh-Hans">
-      <h2>常见问题（FAQ）</h2>
-      <ul>
-        <li><strong>如何打开本地或 iCloud 工程目录？</strong><br />在首页点击「新空间」，选择设备本地或 iCloud Drive 中的任意文件夹即可原地挂载阅读与编辑。</li>
-        <li><strong>如何查看超长 Markdown 文档的段落大纲？</strong><br />进入文档后，从屏幕右侧边缘向左轻滑（或点击右侧大纲滑块）即可呼出并钉住多级章节目录，点击标题即可快速跳转。</li>
-        <li><strong>目前支持哪些文件类型？</strong><br />当前 v1.0 版本专注 Markdown（<code>.md</code>）与常见图片格式，更多文档类型将在后续版本逐步补充。</li>
-        <li><strong>如何导出文档？</strong><br />在文章阅读页右上角点击导出按钮，支持离线导出 A4 PDF、单文件 HTML5、Markdown 与纯文本。</li>
-      </ul>
-
-      <h2>联系我们</h2>
-      <div class="contact-box">
-        如遇到任何使用问题、Bug 反馈或功能建议，欢迎通过以下方式联系我们：<br />
-        <strong>Email：</strong><a href="mailto:torando4651@163.com">torando4651@163.com</a><br />
-        <strong>GitHub Issues：</strong><a href="https://github.com/tornado4651/panora/issues">github.com/tornado4651/panora/issues</a>
+    <section class="doc-hero">
+      <div class="container-narrow">
+        <h1>
+          <span data-i18n="zh">技术支持与常见问题</span>
+          <span data-i18n="en">Support &amp; FAQ</span>
+        </h1>
+        <p>
+          <span data-i18n="zh">使用指南、常见问题解答与开发者直接联系通道。</span>
+          <span data-i18n="en">Quick guides, frequently asked questions, and direct contact channels.</span>
+        </p>
       </div>
     </section>
 
-    <hr class="divider" />
+    <section class="doc-body">
+      <div class="container-narrow">
+        <p class="grouped-section-title">
+          <span data-i18n="zh">常见问题</span>
+          <span data-i18n="en">Frequently Asked Questions</span>
+        </p>
+        <div class="grouped-card">
+          <details class="faq-item" open>
+            <summary>
+              <span data-i18n="zh">如何直接打开本地或 iCloud 工程目录？</span>
+              <span data-i18n="en">How do I open a local or iCloud project folder?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <span data-i18n="zh">在首页点击底部的「新空间」，在系统文件选择器中选中「我的 iPhone / iPad」或「iCloud Drive」里的任意工程目录，即可原地挂载浏览与编辑，无需复制导入。</span>
+              <span data-i18n="en">Tap <strong>New Space</strong> on the home screen and pick any directory from On My iPhone/iPad or iCloud Drive. Panora mounts it directly in place without importing or duplicating your files.</span>
+            </div>
+          </details>
 
-    <section lang="en">
-      <h2>Frequently Asked Questions</h2>
-      <ul>
-        <li><strong>How do I open a local or iCloud project folder?</strong><br />Tap <em>New Space</em> on the home screen and pick any directory from On My iPhone/iPad or iCloud Drive to mount it in place.</li>
-        <li><strong>How do I open the Markdown Outline for long documents?</strong><br />Inside any document, swipe in from the right edge of the screen to reveal and pin the multi-level Table of Contents.</li>
-        <li><strong>Which file formats are supported?</strong><br />Version 1.0 focuses on Markdown (<code>.md</code>) and images, with additional document formats planned for future releases.</li>
-        <li><strong>How do I export a document?</strong><br />Tap the top-right Export button inside a document to export offline as paginated A4 PDF, standalone HTML5, Markdown, or plain text.</li>
-      </ul>
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="zh">如何查看超长 Markdown 文档的段落大纲？</span>
+              <span data-i18n="en">How do I view the Markdown Outline for long documents?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <span data-i18n="zh">打开任意包含标题的 Markdown 文档后，从屏幕右边缘向左轻滑（或点击右侧大纲滑块）即可呼出多级章节目录；在 iPad 上还可以点击图钉按钮将大纲常驻固定在右侧。</span>
+              <span data-i18n="en">Inside any Markdown document with headings, swipe in from the right edge of the screen to open the multi-level Table of Contents. On iPad, tap the pin button to keep the outline docked beside your document.</span>
+            </div>
+          </details>
 
-      <h2>Contact Us</h2>
-      <div class="contact-box">
-        For questions, bug reports, or feature requests, please reach out via:<br />
-        <strong>Email:</strong> <a href="mailto:torando4651@163.com">torando4651@163.com</a><br />
-        <strong>GitHub Issues:</strong> <a href="https://github.com/tornado4651/panora/issues">github.com/tornado4651/panora/issues</a>
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="zh">目前支持哪些文件类型？</span>
+              <span data-i18n="en">Which file types are currently supported?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <span data-i18n="zh">当前 v1.0 版本专注打磨 Markdown（<code>.md</code>）与常见图片格式（PNG / JPEG / HEIC / WebP / SVG）的阅读、编辑与管理体验，其他文档类型将在后续版本逐步补充。</span>
+              <span data-i18n="en">Version 1.0 focuses deeply on Markdown (<code>.md</code>) and common image formats (PNG, JPEG, HEIC, WebP, SVG). Support for additional document formats is planned for future updates.</span>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="zh">支持导出哪些格式？</span>
+              <span data-i18n="en">Which export formats are supported?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <span data-i18n="zh">点击文档右上角导出按钮，支持 100% 离线导出 A4 多页 PDF（含图片与矢量图）、单文件独立 HTML5、Markdown（<code>.md</code>）以及纯文本（<code>.txt</code>）。</span>
+              <span data-i18n="en">Tap the top-right Export button inside any document to export 100% offline as paginated A4 PDF, standalone HTML5, Markdown (<code>.md</code>), or plain text (<code>.txt</code>).</span>
+            </div>
+          </details>
+        </div>
+
+        <p class="grouped-section-title">
+          <span data-i18n="zh">联系我们</span>
+          <span data-i18n="en">Contact</span>
+        </p>
+        <div class="grouped-card">
+          <a class="list-row" href="mailto:torando4651@163.com">
+            <span>
+              <span data-i18n="zh">发送支持邮件</span>
+              <span data-i18n="en">Email Support</span>
+            </span>
+            <span class="list-row-meta">torando4651@163.com</span>
+          </a>
+          <a class="list-row" href="https://github.com/tornado4651/panora/issues" target="_blank" rel="noopener">
+            <span>
+              <span data-i18n="zh">提交问题或建议（GitHub Issues）</span>
+              <span data-i18n="en">Report an Issue or Suggestion</span>
+            </span>
+            <span class="list-row-meta">github.com/tornado4651/panora</span>
+          </a>
+          <a class="list-row" href="./privacy.html">
+            <span>
+              <span data-i18n="zh">查看隐私政策</span>
+              <span data-i18n="en">Read Privacy Policy</span>
+            </span>
+            <span class="list-row-meta">
+              <span data-i18n="zh">零数据收集声明</span>
+              <span data-i18n="en">Data Not Collected</span>
+            </span>
+          </a>
+        </div>
       </div>
     </section>
-
-    <footer>
-      <a href="./privacy.html">Privacy Policy / 隐私政策</a> · © 2026 Panora
-    </footer>
   </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 Panora. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="./index.html">
+          <span data-i18n="zh">产品首页</span>
+          <span data-i18n="en">Home</span>
+        </a>
+        <a href="./support.html">
+          <span data-i18n="zh">技术支持</span>
+          <span data-i18n="en">Support</span>
+        </a>
+        <a href="./privacy.html">
+          <span data-i18n="zh">隐私政策</span>
+          <span data-i18n="en">Privacy Policy</span>
+        </a>
+        <a href="https://github.com/tornado4651/panora/issues" target="_blank" rel="noopener">GitHub Issues</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
 </body>
 </html>
