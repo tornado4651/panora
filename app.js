@@ -2,36 +2,142 @@
   const html = document.documentElement;
   const saved = localStorage.getItem('panora_lang');
   const defaultLang = saved || ((navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en');
+  const darkQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 
   const THEMES = {
+    alabaster: {
+      light: { bg: '#F7F6F2', card: '#FFFFFF', ink: '#161925', muted: '#5D6578', accentBg: '#3548C9', accentInk: '#FFFFFF' },
+      dark: { bg: '#0C0E15', card: '#171A25', ink: '#F3F4F8', muted: '#A7AFC4', accentBg: '#4155DA', accentInk: '#FFFFFF' },
+      zh: {
+        badge: '默认主配色 · 晴釉与星夜',
+        title: '温润瓷白钴靛 ⇄ 午夜黑曜石',
+        body: 'Panora 默认标志配色：白天如温润瓷白画廊般明净克制，夜晚自动沉入深邃星夜黑曜石，让长篇 Markdown 写作与阅读始终专注。',
+        caption: '实机预览 · 晴釉与星夜（Alabaster & Obsidian）',
+      },
+      en: {
+        badge: 'Primary Theme · Alabaster & Obsidian',
+        title: 'Warm porcelain sapphire ⇄ midnight obsidian',
+        body: "Panora's signature default palette: crisp alabaster daylight clarity paired with deep midnight obsidian for effortless late-night reading.",
+        caption: 'Live Capture · Alabaster & Obsidian',
+      },
+    },
     forest: {
       light: { bg: '#DDE7DF', card: '#F4F8F5', ink: '#161B18', muted: '#3E634F', accentBg: '#236344', accentInk: '#FFFFFF' },
-      dark: { bg: '#080808', card: '#141517', ink: '#DADADB', muted: '#9B9C9F', accentBg: '#267349', accentInk: '#FFFFFF' },
-      zh: { badge: '默认 · 森雾与夜', title: '护眼雾绿森林，长文沉浸阅读', body: '正文保持独立中性阅读墨色，不随界面主题偏色，让长达数千字的 AI 工程架构文档始终清晰舒适。' },
-      en: { badge: 'Default · Forest & Obsidian', title: 'Calming forest mist for long-form focus', body: 'Body prose uses an independent neutral reading ink so multi-thousand-word Markdown specs stay effortless on the eyes.' },
-    },
-    alabaster: {
-      light: { bg: '#F7F6F2', card: '#FFFFFF', ink: '#161925', muted: '#5D6578', accentBg: '#3649C2', accentInk: '#FFFFFF' },
-      dark: { bg: '#0C0E15', card: '#171A25', ink: '#F3F4F8', muted: '#98A0B5', accentBg: '#4155DA', accentInk: '#FFFFFF' },
-      zh: { badge: '经典 · 晴釉与星夜', title: '温润瓷白钴靛，经典创作画廊', body: '柔和瓷白画布搭配深邃午夜黑曜石，兼顾白天日光与夜晚低光环境的阅读层次感。' },
-      en: { badge: 'Classic · Alabaster & Obsidian', title: 'Warm porcelain glaze and midnight obsidian', body: 'Soft alabaster surfaces paired with deep sapphire accents for crisp daylight clarity and calm night reading.' },
+      dark: { bg: '#080808', card: '#141517', ink: '#DADADB', muted: '#A4A5A8', accentBg: '#267349', accentInk: '#FFFFFF' },
+      zh: {
+        badge: '辅助配色 · 森雾与夜',
+        title: '护眼雾绿森林，静谧沉浸阅读',
+        body: '柔和的浅雾绿与深黑翡翠组合，适合午后放松阅读或连续审阅超长技术文档，缓解视觉疲劳。',
+        caption: '实机预览 · 森雾与夜（Forest & Obsidian）',
+      },
+      en: {
+        badge: 'Auxiliary · Forest & Obsidian',
+        title: 'Calming forest mist for long-form focus',
+        body: 'Soft mist green and emerald-on-obsidian accents crafted to keep long technical reading sessions calm and comfortable.',
+        caption: 'Live Capture · Forest & Obsidian',
+      },
     },
     glacier: {
       light: { bg: '#F0F1F6', card: '#FFFFFF', ink: '#1A1E26', muted: '#596170', accentBg: '#9E5800', accentInk: '#FFFFFF' },
       dark: { bg: '#263844', card: '#2F4351', ink: '#EEF2F5', muted: '#B6C2CC', accentBg: '#B84714', accentInk: '#FFFFFF' },
-      zh: { badge: '冷暖 · 冰川与暮光', title: '冷调冰川灰蓝配深海暖橙', body: '冷冽清透的灰蓝基底配以克制的琥珀点缀，适合高信息密度的技术文档审阅与整理。' },
-      en: { badge: 'Balanced · Glacier & Dusk', title: 'Cool glacial grey-blue with warm dusk amber', body: 'Crisp cool surfaces paired with restrained amber highlights built for structured technical documentation.' },
+      zh: {
+        badge: '辅助配色 · 冰川与暮光',
+        title: '冷调冰川灰蓝配深海暖橙',
+        body: '冷冽清透的灰蓝基底搭配克制的暮光暖橙，为高信息密度的表格、代码与目录结构带来清爽秩序感。',
+        caption: '实机预览 · 冰川与暮光（Glacier & Dusk）',
+      },
+      en: {
+        badge: 'Auxiliary · Glacier & Dusk',
+        title: 'Cool glacial grey-blue with warm dusk amber',
+        body: 'Crisp cool surfaces paired with restrained amber highlights built for structured tables, code, and outlines.',
+        caption: 'Live Capture · Glacier & Dusk',
+      },
     },
     swiss: {
       light: { bg: '#EBECEE', card: '#FFFFFF', ink: '#16171A', muted: '#5A5B61', accentBg: '#B90D15', accentInk: '#FFFFFF' },
       dark: { bg: '#0F0F0F', card: '#1C1C1D', ink: '#F5F5F5', muted: '#A8A8AD', accentBg: '#3D4700', accentInk: '#F5F5F5' },
-      zh: { badge: '锐利 · 霜绯与荧夜', title: '瑞士画廊朱红配炭黑高对比', body: '致敬瑞士网格排版的克制与高对比度视觉语言，让标题层级、表格与代码块一目了然。' },
-      en: { badge: 'Editorial · Swiss & Volt', title: 'Swiss gallery crimson and high-contrast charcoal', body: 'Inspired by Swiss editorial typography—crisp contrast that makes headings, tables, and code blocks pop.' },
+      zh: {
+        badge: '辅助配色 · 霜绯与荧夜',
+        title: '瑞士画廊朱红配炭黑高对比',
+        body: '致敬瑞士网格排版的锐利与高对比视觉语言，让标题层级、重点标记与任务清单一眼清晰。',
+        caption: '实机预览 · 霜绯与荧夜（Swiss & Volt）',
+      },
+      en: {
+        badge: 'Auxiliary · Swiss & Volt',
+        title: 'Swiss gallery crimson and high-contrast charcoal',
+        body: 'Inspired by Swiss editorial typography—crisp contrast that makes headings, tables, and checklists pop.',
+        caption: 'Live Capture · Swiss & Volt',
+      },
     },
   };
 
   let currentLang = defaultLang;
-  let currentTheme = 'forest';
+  let currentTheme = 'alabaster';
+
+  function currentScheme() {
+    return darkQuery && darkQuery.matches ? 'dark' : 'light';
+  }
+
+  function updateAdaptiveShots() {
+    const scheme = currentScheme();
+    document.querySelectorAll('img[data-shot]').forEach((img) => {
+      const shot = img.dataset.shot;
+      const targetSrc = `./assets/${currentLang}-${scheme}-${shot}.jpg`;
+      if (img.getAttribute('src') !== targetSrc) {
+        img.setAttribute('src', targetSrc);
+      }
+      const targetAlt = currentLang === 'zh' ? img.dataset.altZh : img.dataset.altEn;
+      if (targetAlt) img.setAttribute('alt', targetAlt);
+    });
+  }
+
+  function renderThemePreview() {
+    const card = document.getElementById('theme-preview-card');
+    const scheme = currentScheme();
+    const t = THEMES[currentTheme];
+    const p = scheme === 'dark' ? t.dark : t.light;
+    const copy = currentLang === 'zh' ? t.zh : t.en;
+
+    if (card) {
+      card.style.backgroundColor = p.bg;
+      card.style.color = p.ink;
+      const inner = card.querySelector('.theme-preview-inner');
+      if (inner) {
+        inner.style.backgroundColor = p.card;
+        inner.style.padding = '20px';
+        inner.style.borderRadius = '14px';
+      }
+      const badge = card.querySelector('.theme-preview-badge');
+      if (badge) {
+        badge.textContent = copy.badge;
+        badge.style.backgroundColor = p.accentBg;
+        badge.style.color = p.accentInk;
+      }
+      const title = card.querySelector('h4');
+      if (title) title.textContent = copy.title;
+      const body = card.querySelector('p');
+      if (body) {
+        body.textContent = copy.body;
+        body.style.color = p.muted;
+      }
+    }
+
+    // Switch the real right-side app screenshot to match selected theme + scheme + language
+    const themeShot = document.getElementById('theme-preview-shot');
+    const themeCaption = document.getElementById('theme-preview-caption');
+    if (themeShot) {
+      const nextSrc = `./assets/${currentLang}-${scheme}-theme-${currentTheme}.jpg`;
+      if (themeShot.getAttribute('src') !== nextSrc) {
+        themeShot.style.opacity = '0.65';
+        themeShot.onload = () => { themeShot.style.opacity = '1'; };
+        themeShot.setAttribute('src', nextSrc);
+      }
+      themeShot.setAttribute('alt', copy.caption);
+    }
+    if (themeCaption) {
+      themeCaption.textContent = copy.caption;
+    }
+  }
 
   function applyLang(lang) {
     currentLang = lang;
@@ -43,45 +149,8 @@
       btn.setAttribute('aria-pressed', String(btn.dataset.langBtn === lang));
     });
 
-    document.querySelectorAll('img[data-src-zh][data-src-en]').forEach((img) => {
-      const targetSrc = lang === 'zh' ? img.dataset.srcZh : img.dataset.srcEn;
-      if (img.getAttribute('src') !== targetSrc) img.setAttribute('src', targetSrc);
-      const targetAlt = lang === 'zh' ? img.dataset.altZh : img.dataset.altEn;
-      if (targetAlt) img.setAttribute('alt', targetAlt);
-    });
-
+    updateAdaptiveShots();
     renderThemePreview();
-  }
-
-  function renderThemePreview() {
-    const card = document.getElementById('theme-preview-card');
-    if (!card) return;
-    const isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    const t = THEMES[currentTheme];
-    const p = isDark ? t.dark : t.light;
-    const copy = currentLang === 'zh' ? t.zh : t.en;
-
-    card.style.backgroundColor = p.bg;
-    card.style.color = p.ink;
-    const inner = card.querySelector('.theme-preview-inner');
-    if (inner) {
-      inner.style.backgroundColor = p.card;
-      inner.style.padding = '20px';
-      inner.style.borderRadius = '14px';
-    }
-    const badge = card.querySelector('.theme-preview-badge');
-    if (badge) {
-      badge.textContent = copy.badge;
-      badge.style.backgroundColor = p.accentBg;
-      badge.style.color = p.accentInk;
-    }
-    const title = card.querySelector('h4');
-    if (title) title.textContent = copy.title;
-    const body = card.querySelector('p');
-    if (body) {
-      body.textContent = copy.body;
-      body.style.color = p.muted;
-    }
   }
 
   document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
@@ -111,8 +180,11 @@
     });
   });
 
-  if (window.matchMedia) {
-    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', renderThemePreview);
+  if (darkQuery) {
+    darkQuery.addEventListener('change', () => {
+      updateAdaptiveShots();
+      renderThemePreview();
+    });
   }
 
   // Lightbox for real screenshots

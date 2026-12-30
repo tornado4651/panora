@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Functional Layer: Liquid Glass Sticky Navbar -->
+  <!-- Functional Layer: Liquid Glass Sticky Navbar (Identical 5 links on all pages) -->
   <header class="navbar">
     <div class="container navbar-inner">
       <a class="brand" href="./index.html" aria-label="Panora Home">
@@ -107,14 +107,13 @@
           </div>
         </div>
 
-        <!-- Authentic Real Simulator Stage -->
+        <!-- Authentic Real Simulator Stage (Automatically adapts to Light 晴釉 / Dark 星夜) -->
         <div class="hero-stage">
           <figure class="screen-figure">
             <button class="screen-btn" type="button" aria-label="Zoom iPad Pro 13 screenshot">
               <img
-                src="./assets/zh-ipad-outline.jpg"
-                data-src-zh="./assets/zh-ipad-outline.jpg"
-                data-src-en="./assets/en-ipad-outline.jpg"
+                src="./assets/zh-light-ipad-outline.jpg"
+                data-shot="ipad-outline"
                 data-alt-zh="Panora iPad 13 英寸真实截图：AI 架构长文、GFM 表格、Mermaid 流程图、LaTeX 公式与右侧钉住多级大纲"
                 data-alt-en="Panora on iPad 13-inch: AI engineering architecture Markdown doc with GFM table, Mermaid diagram, LaTeX math, and pinned multi-level outline"
                 alt="Panora iPad 13 英寸真实截图"
@@ -131,9 +130,8 @@
           <figure class="screen-figure">
             <button class="screen-btn" type="button" aria-label="Zoom iPhone 6.9 screenshot">
               <img
-                src="./assets/zh-iphone-home.jpg"
-                data-src-zh="./assets/zh-iphone-home.jpg"
-                data-src-en="./assets/en-iphone-home.jpg"
+                src="./assets/zh-light-iphone-home.jpg"
+                data-shot="iphone-home"
                 data-alt-zh="Panora iPhone 6.9 英寸真实截图：Cover Flow 多空间首页与直开本地目录入口"
                 data-alt-en="Panora on iPhone 6.9-inch: Cover Flow workspace home with New Space and Open Document actions"
                 alt="Panora iPhone 6.9 英寸真实截图"
@@ -165,7 +163,7 @@
         </div>
 
         <div class="bento">
-          <!-- Feature 1: AI-era Long Docs + Local Engineering Directories -->
+          <!-- Feature 1 -->
           <article class="card card-span-7">
             <div class="card-split">
               <div>
@@ -184,9 +182,8 @@
               <div class="card-shot">
                 <button class="screen-btn" type="button" style="border-radius: 16px; box-shadow: none; outline: none;" aria-label="Zoom directory tree screenshot">
                   <img
-                    src="./assets/zh-iphone-tree.jpg"
-                    data-src-zh="./assets/zh-iphone-tree.jpg"
-                    data-src-en="./assets/en-iphone-tree.jpg"
+                    src="./assets/zh-light-iphone-tree.jpg"
+                    data-shot="iphone-tree"
                     data-alt-zh="悬浮三色工程目录树弹窗"
                     data-alt-en="Floating color-coded project directory tree"
                     alt="悬浮三色工程目录树"
@@ -197,7 +194,7 @@
             </div>
           </article>
 
-          <!-- Feature 2: Rich Markdown Syntax & WYSIWYG -->
+          <!-- Feature 2 -->
           <article class="card card-span-5">
             <div class="card-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
@@ -220,7 +217,7 @@
             </div>
           </article>
 
-          <!-- Feature 3: Minimalist UI & 3D Folders -->
+          <!-- Feature 3 -->
           <article class="card card-span-6">
             <div class="card-split">
               <div>
@@ -239,9 +236,8 @@
               <div class="card-shot">
                 <button class="screen-btn" type="button" style="border-radius: 16px; box-shadow: none; outline: none;" aria-label="Zoom 3D folder grid screenshot">
                   <img
-                    src="./assets/zh-iphone-grid.jpg"
-                    data-src-zh="./assets/zh-iphone-grid.jpg"
-                    data-src-en="./assets/en-iphone-grid.jpg"
+                    src="./assets/zh-light-iphone-grid.jpg"
+                    data-shot="iphone-grid"
                     data-alt-zh="3D 磨砂玻璃文件夹与文档网格视图"
                     data-alt-en="3D frosted glass folders and Markdown document grid"
                     alt="3D 磨砂玻璃文件夹网格"
@@ -252,7 +248,7 @@
             </div>
           </article>
 
-          <!-- Feature 4: Honest Scope — MD & Images + Privacy -->
+          <!-- Feature 4 -->
           <article class="card card-span-6">
             <div class="card-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
@@ -283,8 +279,8 @@
             <span data-i18n="en">Native across every screen size.</span>
           </h2>
           <p>
-            <span data-i18n="zh">所有展示画面均直接采自真实 iOS / iPadOS 运行环境，无修饰机框。点击任意画面可放大查看排版细节。</span>
-            <span data-i18n="en">Every preview below is a direct native capture from iOS and iPadOS—no mockups. Tap any screen to inspect full typography detail.</span>
+            <span data-i18n="zh">所有展示画面均直接采自真实 iOS / iPadOS 运行环境，并随系统浅色/深色自动切换真实晴釉与星夜界面。点击任意画面可放大。</span>
+            <span data-i18n="en">Every preview is a direct native capture from iOS and iPadOS, matching your system Light or Dark appearance. Tap any screen to zoom.</span>
           </p>
         </div>
 
@@ -301,7 +297,7 @@
           <div class="gallery-grid-ipad">
             <figure class="screen-figure">
               <button class="screen-btn" type="button" aria-label="Zoom iPad Outline screenshot">
-                <img src="./assets/zh-ipad-outline.jpg" data-src-zh="./assets/zh-ipad-outline.jpg" data-src-en="./assets/en-ipad-outline.jpg" data-alt-zh="iPad Pro 13 英寸 AI 架构长文与多级大纲" data-alt-en="iPad Pro 13-inch AI architecture doc and outline" alt="iPad AI 长文与大纲" loading="lazy" />
+                <img src="./assets/zh-light-ipad-outline.jpg" data-shot="ipad-outline" data-alt-zh="iPad Pro 13 英寸 AI 架构长文与多级大纲" data-alt-en="iPad Pro 13-inch AI architecture doc and outline" alt="iPad AI 长文与大纲" loading="lazy" />
               </button>
               <figcaption class="screen-caption">
                 <span data-i18n="zh">AI 工程长文全语法渲染 + 右侧常驻多级大纲</span>
@@ -310,7 +306,7 @@
             </figure>
             <figure class="screen-figure">
               <button class="screen-btn" type="button" aria-label="Zoom iPad Home screenshot">
-                <img src="./assets/zh-ipad-home.jpg" data-src-zh="./assets/zh-ipad-home.jpg" data-src-en="./assets/en-ipad-home.jpg" data-alt-zh="iPad Pro 13 英寸 Cover Flow 多空间首页" data-alt-en="iPad Pro 13-inch Cover Flow multi-space home" alt="iPad 多空间首页" loading="lazy" />
+                <img src="./assets/zh-light-ipad-home.jpg" data-shot="ipad-home" data-alt-zh="iPad Pro 13 英寸 Cover Flow 多空间首页" data-alt-en="iPad Pro 13-inch Cover Flow multi-space home" alt="iPad 多空间首页" loading="lazy" />
               </button>
               <figcaption class="screen-caption">
                 <span data-i18n="zh">Cover Flow 空间画廊 · 一键挂载外部工程目录</span>
@@ -325,7 +321,7 @@
           <div class="gallery-grid-phone">
             <figure class="screen-figure">
               <button class="screen-btn" type="button" aria-label="Zoom iPhone Home">
-                <img src="./assets/zh-iphone-home.jpg" data-src-zh="./assets/zh-iphone-home.jpg" data-src-en="./assets/en-iphone-home.jpg" data-alt-zh="iPhone 空间首页" data-alt-en="iPhone space home" alt="iPhone 空间首页" loading="lazy" />
+                <img src="./assets/zh-light-iphone-home.jpg" data-shot="iphone-home" data-alt-zh="iPhone 空间首页" data-alt-en="iPhone space home" alt="iPhone 空间首页" loading="lazy" />
               </button>
               <figcaption class="screen-caption">
                 <span data-i18n="zh">多空间画廊首页</span>
@@ -334,7 +330,7 @@
             </figure>
             <figure class="screen-figure">
               <button class="screen-btn" type="button" aria-label="Zoom iPhone Grid">
-                <img src="./assets/zh-iphone-grid.jpg" data-src-zh="./assets/zh-iphone-grid.jpg" data-src-en="./assets/en-iphone-grid.jpg" data-alt-zh="iPhone 3D 文件夹网格" data-alt-en="iPhone 3D folder grid" alt="iPhone 文件夹网格" loading="lazy" />
+                <img src="./assets/zh-light-iphone-grid.jpg" data-shot="iphone-grid" data-alt-zh="iPhone 3D 文件夹网格" data-alt-en="iPhone 3D folder grid" alt="iPhone 文件夹网格" loading="lazy" />
               </button>
               <figcaption class="screen-caption">
                 <span data-i18n="zh">3D 磨砂文件夹</span>
@@ -343,7 +339,7 @@
             </figure>
             <figure class="screen-figure">
               <button class="screen-btn" type="button" aria-label="Zoom iPhone Tree">
-                <img src="./assets/zh-iphone-tree.jpg" data-src-zh="./assets/zh-iphone-tree.jpg" data-src-en="./assets/en-iphone-tree.jpg" data-alt-zh="iPhone 悬浮目录树" data-alt-en="iPhone floating directory tree" alt="iPhone 目录树" loading="lazy" />
+                <img src="./assets/zh-light-iphone-tree.jpg" data-shot="iphone-tree" data-alt-zh="iPhone 悬浮目录树" data-alt-en="iPhone floating directory tree" alt="iPhone 目录树" loading="lazy" />
               </button>
               <figcaption class="screen-caption">
                 <span data-i18n="zh">悬浮三色目录树</span>
@@ -352,7 +348,7 @@
             </figure>
             <figure class="screen-figure">
               <button class="screen-btn" type="button" aria-label="Zoom iPhone Article">
-                <img src="./assets/zh-iphone-article.jpg" data-src-zh="./assets/zh-iphone-article.jpg" data-src-en="./assets/en-iphone-article.jpg" data-alt-zh="iPhone 图文所见即所得画布" data-alt-en="iPhone WYSIWYG article canvas" alt="iPhone 文章画布" loading="lazy" />
+                <img src="./assets/zh-light-iphone-article.jpg" data-shot="iphone-article" data-alt-zh="iPhone 图文所见即所得画布" data-alt-en="iPhone WYSIWYG article canvas" alt="iPhone 文章画布" loading="lazy" />
               </button>
               <figcaption class="screen-caption">
                 <span data-i18n="zh">图文所见即所得</span>
@@ -367,7 +363,7 @@
           <div class="gallery-grid-duo">
             <figure class="screen-figure">
               <button class="screen-btn" type="button" aria-label="Zoom iPhone Duo Grid">
-                <img src="./assets/zh-duo-grid.jpg" data-src-zh="./assets/zh-duo-grid.jpg" data-src-en="./assets/en-duo-grid.jpg" data-alt-zh="iPhone Duo 原生自适应网格视图" data-alt-en="iPhone Duo native adaptive folder grid" alt="iPhone Duo 网格视图" loading="lazy" />
+                <img src="./assets/zh-light-duo-grid.jpg" data-shot="duo-grid" data-alt-zh="iPhone Duo 原生自适应网格视图" data-alt-en="iPhone Duo native adaptive folder grid" alt="iPhone Duo 网格视图" loading="lazy" />
               </button>
               <figcaption class="screen-caption">
                 <span data-i18n="zh">iPhone Duo 原生响应式空间网格</span>
@@ -376,7 +372,7 @@
             </figure>
             <figure class="screen-figure">
               <button class="screen-btn" type="button" aria-label="Zoom iPhone Duo Article">
-                <img src="./assets/zh-duo-article.jpg" data-src-zh="./assets/zh-duo-article.jpg" data-src-en="./assets/en-duo-article.jpg" data-alt-zh="iPhone Duo 图文阅读画布" data-alt-en="iPhone Duo Markdown reading canvas" alt="iPhone Duo 阅读画布" loading="lazy" />
+                <img src="./assets/zh-light-duo-article.jpg" data-shot="duo-article" data-alt-zh="iPhone Duo 图文阅读画布" data-alt-en="iPhone Duo Markdown reading canvas" alt="iPhone Duo 阅读画布" loading="lazy" />
               </button>
               <figcaption class="screen-caption">
                 <span data-i18n="zh">iPhone Duo 沉浸式 Markdown 阅读画布</span>
@@ -388,43 +384,24 @@
       </div>
     </section>
 
-    <!-- Four Dual-Mode Themes -->
+    <!-- Four Dual-Mode Themes (Alabaster & Obsidian Primary + 3 Auxiliary, Live Real Screenshot Switch) -->
     <section id="themes" class="section section-grouped">
       <div class="container">
         <div class="section-head">
           <h2>
-            <span data-i18n="zh">四组双模式主题，独立阅读墨色</span>
-            <span data-i18n="en">Four dual-mode themes, neutral reading ink.</span>
+            <span data-i18n="zh">晴釉与星夜主视觉 · 四组双模式主题</span>
+            <span data-i18n="en">Alabaster &amp; Obsidian, plus three curated themes.</span>
           </h2>
           <p>
-            <span data-i18n="zh">每一组主题均为浅色与深色模式单独调色；文档正文始终采用独立中性墨色，长时间阅读不疲劳。</span>
-            <span data-i18n="en">Each palette is handcrafted for both Light and Dark appearances—while body prose stays in an independent neutral ink for effortless long-form reading.</span>
+            <span data-i18n="zh">以「晴釉与星夜」为核心主配色，并附带三组辅助风格主题；点击下方任意主题，右侧同步切换真实 App 实机画面。</span>
+            <span data-i18n="en">Anchored by Alabaster &amp; Obsidian with three auxiliary themes. Pick any theme below to switch the live app capture on the right.</span>
           </p>
         </div>
 
         <div class="theme-showcase">
           <div>
             <div class="theme-list" role="group" aria-label="Theme palettes">
-              <button class="theme-option" type="button" data-theme-pick="forest" aria-pressed="true">
-                <span class="theme-option-left">
-                  <span class="swatch-group" aria-hidden="true">
-                    <span class="swatch" style="background:#DDE7DF"></span>
-                    <span class="swatch" style="background:#58B04B"></span>
-                    <span class="swatch" style="background:#080808"></span>
-                    <span class="swatch" style="background:#47C86D"></span>
-                  </span>
-                  <span>
-                    <span class="theme-name" data-i18n="zh">森雾与夜</span>
-                    <span class="theme-name" data-i18n="en">Forest &amp; Obsidian</span>
-                  </span>
-                </span>
-                <span class="theme-desc">
-                  <span data-i18n="zh">默认护眼</span>
-                  <span data-i18n="en">Default</span>
-                </span>
-              </button>
-
-              <button class="theme-option" type="button" data-theme-pick="alabaster" aria-pressed="false">
+              <button class="theme-option" type="button" data-theme-pick="alabaster" aria-pressed="true">
                 <span class="theme-option-left">
                   <span class="swatch-group" aria-hidden="true">
                     <span class="swatch" style="background:#F7F6F2"></span>
@@ -438,8 +415,27 @@
                   </span>
                 </span>
                 <span class="theme-desc">
-                  <span data-i18n="zh">经典瓷白</span>
-                  <span data-i18n="en">Classic</span>
+                  <span data-i18n="zh">默认主配色</span>
+                  <span data-i18n="en">Primary</span>
+                </span>
+              </button>
+
+              <button class="theme-option" type="button" data-theme-pick="forest" aria-pressed="false">
+                <span class="theme-option-left">
+                  <span class="swatch-group" aria-hidden="true">
+                    <span class="swatch" style="background:#DDE7DF"></span>
+                    <span class="swatch" style="background:#58B04B"></span>
+                    <span class="swatch" style="background:#080808"></span>
+                    <span class="swatch" style="background:#47C86D"></span>
+                  </span>
+                  <span>
+                    <span class="theme-name" data-i18n="zh">森雾与夜</span>
+                    <span class="theme-name" data-i18n="en">Forest &amp; Obsidian</span>
+                  </span>
+                </span>
+                <span class="theme-desc">
+                  <span data-i18n="zh">辅助 · 护眼</span>
+                  <span data-i18n="en">Auxiliary</span>
                 </span>
               </button>
 
@@ -457,8 +453,8 @@
                   </span>
                 </span>
                 <span class="theme-desc">
-                  <span data-i18n="zh">冷暖平衡</span>
-                  <span data-i18n="en">Balanced</span>
+                  <span data-i18n="zh">辅助 · 冷暖</span>
+                  <span data-i18n="en">Auxiliary</span>
                 </span>
               </button>
 
@@ -476,36 +472,32 @@
                   </span>
                 </span>
                 <span class="theme-desc">
-                  <span data-i18n="zh">高对比画廊</span>
-                  <span data-i18n="en">Editorial</span>
+                  <span data-i18n="zh">辅助 · 画廊</span>
+                  <span data-i18n="en">Auxiliary</span>
                 </span>
               </button>
             </div>
 
             <div id="theme-preview-card" class="theme-preview-card">
               <div class="theme-preview-inner">
-                <span class="theme-preview-badge">默认 · 森雾与夜</span>
-                <h4>护眼雾绿森林，长文沉浸阅读</h4>
-                <p>正文保持独立中性阅读墨色，不随界面主题偏色。</p>
+                <span class="theme-preview-badge">默认主配色 · 晴釉与星夜</span>
+                <h4>温润瓷白钴靛 ⇄ 午夜黑曜石</h4>
+                <p>Panora 默认标志配色：白天明净克制，夜晚沉入深邃星夜黑曜石。</p>
               </div>
             </div>
           </div>
 
           <figure class="screen-figure" style="max-width: 340px; margin: 0 auto;">
-            <button class="screen-btn" type="button" aria-label="Zoom Panora Settings screenshot">
+            <button class="screen-btn" type="button" aria-label="Zoom Panora Theme screenshot">
               <img
-                src="./assets/zh-iphone-settings.jpg"
-                data-src-zh="./assets/zh-iphone-settings.jpg"
-                data-src-en="./assets/en-iphone-settings.jpg"
-                data-alt-zh="Panora 原生设置面板：四组双模式主题、显示效果与阅读字号调节"
-                data-alt-en="Panora native Settings sheet showing four themes, display layout, and font size"
-                alt="Panora 设置面板"
+                id="theme-preview-shot"
+                src="./assets/zh-light-theme-alabaster.jpg"
+                alt="实机预览 · 晴釉与星夜（Alabaster & Obsidian）"
                 loading="lazy"
               />
             </button>
-            <figcaption class="screen-caption">
-              <span data-i18n="zh">原生设置面板 · 12pt–28pt 阅读字号自由调节</span>
-              <span data-i18n="en">Native Settings · 12pt–28pt custom reading type</span>
+            <figcaption id="theme-preview-caption" class="screen-caption">
+              实机预览 · 晴釉与星夜（Alabaster &amp; Obsidian）
             </figcaption>
           </figure>
         </div>
