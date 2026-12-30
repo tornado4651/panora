@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panora — Support / 技术支持</title>
+  <style>
+    :root {
+      --bg: #f6f7f5;
+      --card: #ffffff;
+      --text: #1c1f1d;
+      --muted: #5c6660;
+      --accent: #2f6f4e;
+      --border: rgba(28, 31, 29, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1210;
+        --card: #181c19;
+        --text: #eef1ef;
+        --muted: #9aa59e;
+        --accent: #68b88c;
+        --border: rgba(255, 255, 255, 0.08);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 40px 20px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px 36px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.04);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); font-size: 15px; margin-bottom: 28px; }
+    h2 { font-size: 18px; margin-top: 28px; margin-bottom: 10px; color: var(--accent); }
+    .contact-box {
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      margin: 16px 0;
+    }
+    p, li { font-size: 15px; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .divider { border: 0; border-top: 1px dashed var(--border); margin: 36px 0; }
+    footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Panora 技术支持 · Support</h1>
+    <p class="subtitle">极简 Markdown 空间编辑器与长文大纲阅读工具 · Minimalist Markdown Space Editor &amp; Reader</p>
+
+    <section lang="zh-Hans">
+      <h2>常见问题（FAQ）</h2>
+      <ul>
+        <li><strong>如何打开本地或 iCloud 工程目录？</strong><br />在首页点击「新空间」，选择设备本地或 iCloud Drive 中的任意文件夹即可原地挂载阅读与编辑。</li>
+        <li><strong>如何查看超长 Markdown 文档的段落大纲？</strong><br />进入文档后，从屏幕右侧边缘向左轻滑（或点击右侧大纲滑块）即可呼出并钉住多级章节目录，点击标题即可快速跳转。</li>
+        <li><strong>目前支持哪些文件类型？</strong><br />当前 v1.0 版本专注 Markdown（<code>.md</code>）与常见图片格式，更多文档类型将在后续版本逐步补充。</li>
+        <li><strong>如何导出文档？</strong><br />在文章阅读页右上角点击导出按钮，支持离线导出 A4 PDF、单文件 HTML5、Markdown 与纯文本。</li>
+      </ul>
+
+      <h2>联系我们</h2>
+      <div class="contact-box">
+        如遇到任何使用问题、Bug 反馈或功能建议，欢迎通过以下方式联系我们：<br />
+        <strong>Email：</strong><a href="mailto:torando4651@163.com">torando4651@163.com</a><br />
+        <strong>GitHub Issues：</strong><a href="https://github.com/tornado4651/panora/issues">github.com/tornado4651/panora/issues</a>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section lang="en">
+      <h2>Frequently Asked Questions</h2>
+      <ul>
+        <li><strong>How do I open a local or iCloud project folder?</strong><br />Tap <em>New Space</em> on the home screen and pick any directory from On My iPhone/iPad or iCloud Drive to mount it in place.</li>
+        <li><strong>How do I open the Markdown Outline for long documents?</strong><br />Inside any document, swipe in from the right edge of the screen to reveal and pin the multi-level Table of Contents.</li>
+        <li><strong>Which file formats are supported?</strong><br />Version 1.0 focuses on Markdown (<code>.md</code>) and images, with additional document formats planned for future releases.</li>
+        <li><strong>How do I export a document?</strong><br />Tap the top-right Export button inside a document to export offline as paginated A4 PDF, standalone HTML5, Markdown, or plain text.</li>
+      </ul>
+
+      <h2>Contact Us</h2>
+      <div class="contact-box">
+        For questions, bug reports, or feature requests, please reach out via:<br />
+        <strong>Email:</strong> <a href="mailto:torando4651@163.com">torando4651@163.com</a><br />
+        <strong>GitHub Issues:</strong> <a href="https://github.com/tornado4651/panora/issues">github.com/tornado4651/panora/issues</a>
+      </div>
+    </section>
+
+    <footer>
+      <a href="./privacy.html">Privacy Policy / 隐私政策</a> · © 2026 Panora
+    </footer>
+  </main>
+</body>
+</html>

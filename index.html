@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panora — Minimalist Markdown Space for iPhone &amp; iPad</title>
+  <style>
+    :root {
+      --bg: #f3f6f4;
+      --card: #ffffff;
+      --text: #161b18;
+      --muted: #56615b;
+      --accent: #2f6f4e;
+      --border: rgba(22, 27, 24, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1210;
+        --card: #181c19;
+        --text: #eef1ef;
+        --muted: #9aa59e;
+        --accent: #68b88c;
+        --border: rgba(255, 255, 255, 0.08);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 48px 20px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 44px 36px;
+      box-shadow: 0 14px 42px rgba(0, 0, 0, 0.05);
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(47, 111, 78, 0.12);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 10px; font-size: 34px; letter-spacing: -0.025em; }
+    .lead { color: var(--muted); font-size: 16px; margin-bottom: 28px; }
+    ul { padding-left: 20px; margin-bottom: 32px; }
+    li { margin-bottom: 8px; font-size: 15px; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .btn.secondary {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+    footer { margin-top: 28px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">iPhone &amp; iPad · 100% Offline</span>
+    <h1>Panora</h1>
+    <p class="lead">
+      移动端极简美学 Markdown 空间编辑器 · Minimalist Markdown Space Editor &amp; Long-Doc Reader.
+    </p>
+    <ul>
+      <li><strong>直开本地与 iCloud 工程目录</strong> — 原地挂载，免导入、不锁死格式（Open local &amp; iCloud project folders in place）</li>
+      <li><strong>AI 时代长文大纲阅读</strong> — 右滑呼出并钉住多级段落大纲，快速穿梭超长文档（Multi-level Markdown Outline）</li>
+      <li><strong>丰富语法 · 所见即所得</strong> — GFM 表格、Mermaid 图表、LaTeX 数学公式、离线 PDF / HTML5 导出</li>
+      <li><strong>专注 Markdown 与图片 · 零数据收集</strong> — 纯本地离线运行，无账号、无追踪（100% Local &amp; Private）</li>
+    </ul>
+    <div class="links">
+      <a class="btn" href="./support.html">技术支持 / Support</a>
+      <a class="btn secondary" href="./privacy.html">隐私政策 / Privacy Policy</a>
+    </div>
+    <footer>© 2026 Panora. All rights reserved.</footer>
+  </main>
+</body>
+</html>
