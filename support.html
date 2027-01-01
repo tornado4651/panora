@@ -24,12 +24,12 @@
           <span data-i18n="en">Features</span>
         </a>
         <a class="nav-link" href="./index.html#devices">
-          <span data-i18n="zh">多端实机</span>
-          <span data-i18n="en">Devices</span>
+          <span data-i18n="zh">应用截图</span>
+          <span data-i18n="en">Gallery</span>
         </a>
-        <a class="nav-link" href="./index.html#themes">
-          <span data-i18n="zh">主题风格</span>
-          <span data-i18n="en">Themes</span>
+        <a class="nav-link" href="./index.html#roadmap">
+          <span data-i18n="zh">即将上线</span>
+          <span data-i18n="en">Roadmap</span>
         </a>
         <a class="nav-link" href="./support.html" aria-current="page">
           <span data-i18n="zh">技术支持</span>
@@ -41,9 +41,15 @@
         </a>
       </nav>
 
-      <div class="segmented" role="group" aria-label="Language">
+      <div class="options">
+        <button id="appearance" aria-label="切换深浅外观 / Toggle appearance">
+          <svg class="moon" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
+        <div class="segmented" role="group" aria-label="Language">
         <button class="segment-btn" type="button" data-lang-btn="zh" aria-pressed="true">中文</button>
         <button class="segment-btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
       </div>
     </div>
   </header>
@@ -77,7 +83,43 @@
             </summary>
             <div class="faq-answer">
               <span data-i18n="zh">在首页点击底部的「新空间」，在系统文件选择器中选中「我的 iPhone / iPad」或「iCloud Drive」里的任意工程目录，即可原地挂载浏览与编辑，无需复制导入。</span>
-              <span data-i18n="en">Tap <strong>New Space</strong> on the home screen and pick any directory from On My iPhone/iPad or iCloud Drive. Panora mounts it directly in place without importing or duplicating your files.</span>
+              <span data-i18n="en">Tap <strong>New Workspace</strong> on the home screen and pick any directory from On My iPhone/iPad or iCloud Drive. Panora mounts it directly in place without importing or duplicating your files.</span>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="zh">如何查看项目目录和文件列表？</span>
+              <span data-i18n="en">How can I browse a project?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <span data-i18n="zh">进入空间后，点左上角的空间名称展开目录树。点设置，在「展示方式」中选择图标或列表，也能调整项目大小与排序。</span>
+              <span data-i18n="en">Tap the workspace name to open its file tree. In Settings, choose Icons or List and adjust the item size and sort order.</span>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="zh">可以直接打开 GitHub 仓库吗？</span>
+              <span data-i18n="en">Can I open a GitHub repository directly?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <span data-i18n="zh">1.0 可以打开已保存在本地或 iCloud Drive 的项目文件夹。直连 GitHub 和更多文件格式在后续计划中。</span>
+              <span data-i18n="en">Version 1.0 opens project folders stored locally or in iCloud Drive. Direct GitHub access and more file formats are planned.</span>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="zh">如何切换外观？</span>
+              <span data-i18n="en">How do I change the appearance?</span>
+              <svg class="faq-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <span data-i18n="zh">点设置，选择浅色、深色或跟随系统。可以单独调整阅读字号。更多颜色主题将在后续版本推出。</span>
+              <span data-i18n="en">Choose Light, Dark or System in Settings. Adjust the text size separately. More color themes are planned for future releases.</span>
             </div>
           </details>
 

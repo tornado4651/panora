@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Panora — 极简美观的移动端 Markdown 空间编辑器</title>
-  <meta name="description" content="Panora 主打移动端优雅简洁的 Markdown 空间体验：全语法支持、空间多结构展示与文档目录大纲、适配所有 iOS 机型与多种主题风格。" />
+  <title>Panora — iPhone 与 iPad 上的 Markdown 项目文档编辑器</title>
+  <meta name="description" content="在 iPhone 和 iPad 上阅读和编辑工程与 AI 项目的 Markdown 文档。打开 README.md 和 AGENTS.md，离线查看 Mermaid、LaTeX、表格与多级大纲。" />
+  <meta property="og:title" content="Panora — Markdown for iPhone &amp; iPad" />
+  <meta property="og:image" content="https://tornado4651.github.io/panora/assets/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <link rel="icon" type="image/png" href="./assets/icon-light.png" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
@@ -26,12 +30,12 @@
           <span data-i18n="en">Features</span>
         </a>
         <a class="nav-link" href="#devices">
-          <span data-i18n="zh">多端实机</span>
-          <span data-i18n="en">Devices</span>
+          <span data-i18n="zh">应用截图</span>
+          <span data-i18n="en">Gallery</span>
         </a>
-        <a class="nav-link" href="#themes">
-          <span data-i18n="zh">主题风格</span>
-          <span data-i18n="en">Themes</span>
+        <a class="nav-link" href="#roadmap">
+          <span data-i18n="zh">即将上线</span>
+          <span data-i18n="en">Roadmap</span>
         </a>
         <a class="nav-link" href="./support.html">
           <span data-i18n="zh">技术支持</span>
@@ -43,480 +47,166 @@
         </a>
       </nav>
 
-      <div class="segmented" role="group" aria-label="Language">
+      <div class="options">
+        <button id="appearance" aria-label="切换深浅外观 / Toggle appearance">
+          <svg class="moon" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
+        <div class="segmented" role="group" aria-label="Language">
         <button class="segment-btn" type="button" data-lang-btn="zh" aria-pressed="true">中文</button>
         <button class="segment-btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
     <section class="hero">
-      <div class="container">
-        <div class="hero-header">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/icon-dark.png" />
-            <img class="hero-app-icon" src="./assets/icon-light.png" alt="Panora App Icon" width="76" height="76" />
-          </picture>
-
+      <div class="container spread">
+        <div class="intro">
+          <div class="eyebrow">Panora 1.0 <i></i> iPhone &amp; iPad</div>
           <h1>
-            <span data-i18n="zh">优雅简洁的移动端<br />Markdown 空间</span>
-            <span data-i18n="en">Elegant, minimalist<br />Markdown on mobile.</span>
+            <span data-i18n="zh">AI 时代的<br><em>Markdown 空间</em></span>
+            <span data-i18n="en">Your project.<br><em>In Markdown.</em></span>
           </h1>
-
-          <p class="hero-lead">
-            <span data-i18n="zh">为 AI 时代的工程与项目 Markdown 文档而生。全语法支持、空间多结构管理、多级目录大纲，全面适配所有 iOS 机型。</span>
-            <span data-i18n="en">Built for engineering and AI project Markdown docs. Full syntax, multi-structure spaces, live outline, and native fit across every iOS device.</span>
-          </p>
-
-          <div class="hero-actions">
-            <a class="btn btn-prominent" href="#devices">
-              <span data-i18n="zh">浏览多端实机</span>
-              <span data-i18n="en">Explore Devices</span>
+          <p data-i18n="zh">工程团队用 README.md 说明项目，用 AGENTS.md 约定 AI 如何协作。在 iPhone 和 iPad 上打开项目文件夹，就能直接读写。</p>
+          <p data-i18n="en">Read the README, refine AGENTS.md and check off the plan. Open the project folder you share with your team and AI agents, right on iPhone or iPad.</p>
+          <div class="actions">
+            <a href="#features" class="primary"><span data-i18n="zh">探索核心功能</span><span data-i18n="en">Explore features</span>
+              <svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg>
             </a>
-            <a class="btn btn-tinted" href="#roadmap">
-              <span data-i18n="zh">即将上线功能</span>
-              <span data-i18n="en">Coming Soon</span>
+            <a href="#devices" class="preview-link"><span data-i18n="zh">预览应用界面</span><span data-i18n="en">App preview</span>
+              <svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>
             </a>
           </div>
         </div>
-
-        <!-- Authentic Real Simulator Hero Stage -->
-        <div class="hero-stage">
-          <figure class="screen-figure">
-            <button class="screen-btn" type="button" aria-label="Zoom iPad Pro 13 screenshot">
-              <img
-                src="./assets/zh-light-ipad-outline.jpg"
-                data-shot="ipad-outline"
-                data-alt-zh="Panora iPad 13 英寸真实截图：AI 工程长文全语法渲染与右侧钉住多级大纲"
-                data-alt-en="Panora on iPad 13-inch: full Markdown syntax with pinned multi-level outline"
-                alt="Panora iPad 13 英寸真实截图"
-                width="1200"
-                height="1600"
-              />
-            </button>
-          </figure>
-
-          <figure class="screen-figure">
-            <button class="screen-btn" type="button" aria-label="Zoom iPhone 6.9 screenshot">
-              <img
-                src="./assets/zh-light-iphone-home.jpg"
-                data-shot="iphone-home"
-                data-alt-zh="Panora iPhone 6.9 英寸真实截图：空间首页"
-                data-alt-en="Panora on iPhone 6.9-inch: workspace home"
-                alt="Panora iPhone 6.9 英寸真实截图"
-                width="644"
-                height="1400"
-              />
-            </button>
-          </figure>
+        <div class="stage">
+          <button class="shot tablet"><img data-shot="ipad-guide" width="2064" height="2752" fetchpriority="high" alt="Panora · iPad"></button>
+          <button class="shot phone"><img data-shot="iphone-grid" width="1320" height="2868" fetchpriority="high" alt="Panora · iPhone"></button>
         </div>
       </div>
     </section>
 
-    <!-- A: 产品主打（5 大核心） -->
-    <section id="features" class="section section-grouped">
-      <div class="container">
-        <div class="section-head">
-          <h2>
-            <span data-i18n="zh">简洁优雅，专注当下文档交互</span>
-            <span data-i18n="en">Designed for modern Markdown workflows.</span>
-          </h2>
+    <section class="container features" id="features">
+      <div class="copy">
+        <div class="eyebrow">AGENTS.md</div>
+        <h2 data-i18n="zh">一份文档，<br>让人和 AI 读懂项目。</h2>
+        <h2 data-i18n="en">One file for your team<br>and your AI agent.</h2>
+        <p data-i18n="zh">把协作规则、构建步骤和验收清单写进项目。双击段落就能修改，也能切到 Markdown 源码，查看每一处标记。</p>
+        <p data-i18n="en">Keep conventions, build steps and release checklists in the project. Double-tap a paragraph to edit it, or switch to Markdown source to check the details.</p>
+        <div class="syntax">
+          <h3 data-i18n="zh">Markdown 全语法支持</h3><h3 data-i18n="en">Full Markdown syntax</h3>
+          <p data-i18n="zh">从标题、引用、任务清单到 GFM 表格、代码高亮、Mermaid 图表与 LaTeX 公式，都能离线查看。支持 GitHub 提示框、折叠块和 YAML 文档头。</p>
+          <p data-i18n="en">Read headings, quotes, tasks, GFM tables, highlighted code, Mermaid diagrams and LaTeX math offline. GitHub alerts, collapsible sections and YAML front matter are supported too.</p>
         </div>
+        <a href="#devices"><span data-i18n="zh">对比不同屏幕上的同一份文档</span><span data-i18n="en">Compare screens</span> ↓</a>
+      </div>
+      <div class="demo">
+        <div class="segmented" role="group" aria-label="AGENTS.md">
+          <button class="segment-btn" data-example="article" aria-pressed="true"><span data-i18n="zh">预览</span><span data-i18n="en">Preview</span></button>
+          <button class="segment-btn" data-example="source" aria-pressed="false"><span data-i18n="zh">源码</span><span data-i18n="en">Source</span></button>
+          <button class="segment-btn" data-example="guide" aria-pressed="false"><span data-i18n="zh">大纲</span><span data-i18n="en">Outline</span></button>
+        </div>
+        <button class="shot"><img data-shot="iphone-article" loading="lazy" width="1320" height="2868" alt="AGENTS.md"></button>
+      </div>
+    </section>
+    <section class="container benefits">
+      <article>
+        <svg viewBox="0 0 32 32"><path d="M3 10V7a2 2 0 0 1 2-2h7l4 4h11a2 2 0 0 1 2 2v13a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V10ZM3 13h26"/></svg>
+        <h3 data-i18n="zh">一个项目，一个空间</h3><h3 data-i18n="en">A space for each project</h3>
+        <p data-i18n="zh">打开本地或 iCloud 文件夹，无需导入。用网格浏览，用列表查看详情，展开目录树切换文件。</p>
+        <p data-i18n="en">Open local or iCloud folders in place. Browse the grid, scan a detailed list, or switch files from the directory tree.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="22" rx="4"/><path d="M18 5v22M22 11h3m-3 5h3m-3 5h2M8 11h5m-5 5h5"/></svg>
+        <h3 data-i18n="zh">长文自带多级大纲</h3><h3 data-i18n="en">An outline for long specs</h3>
+        <p data-i18n="zh">从右侧滑出按标题生成的大纲，点按跳转到指定章节。在 iPad 上固定大纲，边读边查。</p>
+        <p data-i18n="en">Swipe in from the right to jump between headings. Pin the outline on iPad to keep sections in view.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 32 32"><path d="M16 19V3M10 9l6-6 6 6M9 13H7a3 3 0 0 0-3 3v9a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3v-9a3 3 0 0 0-3-3h-2"/></svg>
+        <h3 data-i18n="zh">离线交付项目文档</h3><h3 data-i18n="en">Share your work offline</h3>
+        <p data-i18n="zh">把评审稿导出为 PDF 或独立 HTML，也可以保留 Markdown 或纯文本，继续在电脑上编辑。</p>
+        <p data-i18n="en">Export a PDF or standalone HTML file for review. Keep the Markdown or plain text for your next editing session.</p>
+      </article>
+    </section>
 
-        <div class="bento">
-          <!-- Pillar 2: AI Era Engineering MD + Full Syntax -->
-          <article class="card card-span-7">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-            </div>
-            <h3>
-              <span data-i18n="zh">AI 时代工程文档核心 · Markdown 语法全支持</span>
-              <span data-i18n="en">Built for AI &amp; engineering docs · Full Markdown syntax</span>
-            </h3>
-            <p>
-              <span data-i18n="zh">在 AI 时代，工程项目与 AI 项目的 Markdown 文档已成为核心交互载体。Panora 直开本地与 iCloud 工程目录，所见即所得流畅编辑，完整覆盖高阶技术文档语法。</span>
-              <span data-i18n="en">Markdown is the core interface of modern AI and engineering projects. Open local or iCloud project folders directly and edit with full WYSIWYG syntax support.</span>
-            </p>
-            <div class="tag-list">
-              <span class="tag">GFM Tables</span>
-              <span class="tag">Mermaid</span>
-              <span class="tag">LaTeX Math</span>
-              <span class="tag">GitHub Alerts</span>
-              <span class="tag">YAML Frontmatter</span>
-              <span class="tag">PDF / HTML5</span>
-            </div>
-          </article>
-
-          <!-- Pillar 1: 优雅简洁 -->
-          <article class="card card-span-5">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>
-            </div>
-            <h3>
-              <span data-i18n="zh">优雅简洁，原生质感</span>
-              <span data-i18n="en">Elegant, minimalist, native.</span>
-            </h3>
-            <p>
-              <span data-i18n="zh">克制的 Liquid Glass 液态玻璃交互与留白美学，去掉冗余工具栏与干扰，让每一篇长文与图片都赏心悦目。</span>
-              <span data-i18n="en">Restrained Liquid Glass navigation and generous whitespace keep your focus purely on reading and writing.</span>
-            </p>
-          </article>
-
-          <!-- Pillar 3: 空间多结构展示 & MD 文档目录大纲 -->
-          <article class="card card-span-6">
-            <div class="card-split">
-              <div>
-                <div class="card-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
-                </div>
-                <h3>
-                  <span data-i18n="zh">空间多结构展示 · 文档目录大纲</span>
-                  <span data-i18n="en">Multi-structure spaces &amp; Markdown outline</span>
-                </h3>
-                <p>
-                  <span data-i18n="zh">自由切换 3D 文件夹网格、列表与悬浮三色目录树；长文阅读右滑即可呼出并钉住多级段落大纲，快速定位任意章节。</span>
-                  <span data-i18n="en">Switch between 3D folder grids, lists, and a floating file tree. Swipe in anytime to reveal and pin a multi-level Markdown Outline.</span>
-                </p>
-              </div>
-              <div class="card-shot">
-                <button class="screen-btn" type="button" style="border-radius: 16px; box-shadow: none; outline: none;" aria-label="Zoom directory tree screenshot">
-                  <img
-                    src="./assets/zh-light-iphone-tree.jpg"
-                    data-shot="iphone-tree"
-                    data-alt-zh="悬浮三色工程目录树弹窗"
-                    data-alt-en="Floating color-coded project directory tree"
-                    alt="悬浮三色工程目录树"
-                    loading="lazy"
-                  />
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Pillar 4: 主打移动端，适配所有 iOS 机型 -->
-          <article class="card card-span-6">
-            <div class="card-split">
-              <div>
-                <div class="card-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-                </div>
-                <h3>
-                  <span data-i18n="zh">主打移动端 · 适配所有 iOS 机型</span>
-                  <span data-i18n="en">Mobile-first across every iOS device</span>
-                </h3>
-                <p>
-                  <span data-i18n="zh">纯原生 SwiftUI 响应架构，从单手握持的 iPhone、双形态 iPhone Duo 到大屏 iPad，每一寸屏幕都恰到好处。</span>
-                  <span data-i18n="en">100% native SwiftUI layout adapts seamlessly across iPhone, iPhone Duo (folded &amp; unfolded), and iPad.</span>
-                </p>
-              </div>
-              <div class="card-shot">
-                <button class="screen-btn" type="button" style="border-radius: 16px; box-shadow: none; outline: none;" aria-label="Zoom 3D folder grid screenshot">
-                  <img
-                    src="./assets/zh-light-iphone-grid.jpg"
-                    data-shot="iphone-grid"
-                    data-alt-zh="3D 磨砂玻璃文件夹与文档网格视图"
-                    data-alt-en="3D frosted glass folders and Markdown document grid"
-                    alt="3D 磨砂玻璃文件夹网格"
-                    loading="lazy"
-                  />
-                </button>
-              </div>
-            </div>
-          </article>
+    <section id="devices">
+      <div class="container">
+        <div class="gallery-head">
+          <h2><span data-i18n="zh">从 iPhone 到 iPad</span><span data-i18n="en">Made for every screen</span></h2>
+          <div class="segmented" role="group" aria-label="Device">
+            <button class="segment-btn" data-device="iphone" aria-pressed="true">iPhone</button>
+            <button class="segment-btn" data-device="ipad" aria-pressed="false">iPad</button>
+            <button class="segment-btn" data-device="duo" aria-pressed="false">iPhone Duo</button>
+          </div>
+        </div>
+        <p class="devices-lead" data-i18n="zh">适配运行 iOS 18 或 iPadOS 18 及以上版本的全系列 iPhone 和 iPad。随屏幕宽度调整网格列数和阅读区域，横竖屏都好读。</p>
+        <p class="devices-lead" data-i18n="en">Designed for iPhone and iPad running iOS or iPadOS 18 and later. Grid columns and text width adapt to portrait, landscape and different screen sizes.</p>
+        <div id="gallery" data-model="iphone"></div>
+        <div class="gallery-controls">
+          <span data-i18n="zh">iOS 27.3 模拟器截图 · 点按放大</span><span data-i18n="en">iOS 27.3 Simulator · Tap to enlarge</span>
+          <div class="track"><div></div></div>
+          <button class="circle" id="prev" aria-label="上一组 / Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="circle" id="next" aria-label="下一组 / Next"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
         </div>
       </div>
     </section>
 
-    <!-- Multi-Device Real Simulator Showcase -->
-    <section id="devices" class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2>
-            <span data-i18n="zh">适配所有 iOS 机型</span>
-            <span data-i18n="en">Tailored for every iOS device.</span>
-          </h2>
-        </div>
-
-        <div class="device-controls">
-          <div class="segmented" role="tablist" aria-label="Device previews">
-            <button class="segment-btn segment-btn-lg" type="button" role="tab" data-device-tab="ipad" aria-selected="true">iPad 13"</button>
-            <button class="segment-btn segment-btn-lg" type="button" role="tab" data-device-tab="iphone" aria-selected="false">iPhone 6.9"</button>
-            <button class="segment-btn segment-btn-lg" type="button" role="tab" data-device-tab="duo" aria-selected="false">iPhone Duo</button>
-          </div>
-        </div>
-
-        <!-- iPad Panel -->
-        <div class="device-panel" data-device-panel="ipad" role="tabpanel">
-          <div class="gallery-grid-ipad">
-            <figure class="screen-figure">
-              <button class="screen-btn" type="button" aria-label="Zoom iPad Outline screenshot">
-                <img src="./assets/zh-light-ipad-outline.jpg" data-shot="ipad-outline" data-alt-zh="iPad Pro 13 英寸 AI 架构长文与多级大纲" data-alt-en="iPad Pro 13-inch AI architecture doc and outline" alt="iPad AI 长文与大纲" loading="lazy" />
-              </button>
-              <figcaption class="screen-caption">
-                <span data-i18n="zh">全语法渲染与常驻大纲</span>
-                <span data-i18n="en">Full Syntax &amp; Pinned Outline</span>
-              </figcaption>
-            </figure>
-            <figure class="screen-figure">
-              <button class="screen-btn" type="button" aria-label="Zoom iPad Home screenshot">
-                <img src="./assets/zh-light-ipad-home.jpg" data-shot="ipad-home" data-alt-zh="iPad Pro 13 英寸 Cover Flow 多空间首页" data-alt-en="iPad Pro 13-inch Cover Flow multi-space home" alt="iPad 多空间首页" loading="lazy" />
-              </button>
-              <figcaption class="screen-caption">
-                <span data-i18n="zh">多空间画廊首页</span>
-                <span data-i18n="en">Multi-Space Home</span>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <!-- iPhone Panel -->
-        <div class="device-panel" data-device-panel="iphone" role="tabpanel" hidden>
-          <div class="gallery-grid-phone">
-            <figure class="screen-figure">
-              <button class="screen-btn" type="button" aria-label="Zoom iPhone Home">
-                <img src="./assets/zh-light-iphone-home.jpg" data-shot="iphone-home" data-alt-zh="iPhone 空间首页" data-alt-en="iPhone space home" alt="iPhone 空间首页" loading="lazy" />
-              </button>
-              <figcaption class="screen-caption">
-                <span data-i18n="zh">空间首页</span>
-                <span data-i18n="en">Space Home</span>
-              </figcaption>
-            </figure>
-            <figure class="screen-figure">
-              <button class="screen-btn" type="button" aria-label="Zoom iPhone Grid">
-                <img src="./assets/zh-light-iphone-grid.jpg" data-shot="iphone-grid" data-alt-zh="iPhone 3D 文件夹网格" data-alt-en="iPhone 3D folder grid" alt="iPhone 文件夹网格" loading="lazy" />
-              </button>
-              <figcaption class="screen-caption">
-                <span data-i18n="zh">3D 文件夹</span>
-                <span data-i18n="en">3D Folders</span>
-              </figcaption>
-            </figure>
-            <figure class="screen-figure">
-              <button class="screen-btn" type="button" aria-label="Zoom iPhone Tree">
-                <img src="./assets/zh-light-iphone-tree.jpg" data-shot="iphone-tree" data-alt-zh="iPhone 悬浮目录树" data-alt-en="iPhone floating directory tree" alt="iPhone 目录树" loading="lazy" />
-              </button>
-              <figcaption class="screen-caption">
-                <span data-i18n="zh">工程目录树</span>
-                <span data-i18n="en">Directory Tree</span>
-              </figcaption>
-            </figure>
-            <figure class="screen-figure">
-              <button class="screen-btn" type="button" aria-label="Zoom iPhone Article">
-                <img src="./assets/zh-light-iphone-article.jpg" data-shot="iphone-article" data-alt-zh="iPhone 图文所见即所得画布" data-alt-en="iPhone WYSIWYG article canvas" alt="iPhone 文章画布" loading="lazy" />
-              </button>
-              <figcaption class="screen-caption">
-                <span data-i18n="zh">所见即所得</span>
-                <span data-i18n="en">WYSIWYG Canvas</span>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <!-- iPhone Duo Panel -->
-        <div class="device-panel" data-device-panel="duo" role="tabpanel" hidden>
-          <div class="gallery-grid-duo">
-            <figure class="screen-figure">
-              <button class="screen-btn" type="button" aria-label="Zoom iPhone Duo Grid">
-                <img src="./assets/zh-light-duo-grid.jpg" data-shot="duo-grid" data-alt-zh="iPhone Duo 外屏空间网格" data-alt-en="iPhone Duo cover display folder grid" alt="iPhone Duo 外屏网格" loading="lazy" />
-              </button>
-              <figcaption class="screen-caption">
-                <span data-i18n="zh">外屏 · 空间网格</span>
-                <span data-i18n="en">Cover Display · Grid</span>
-              </figcaption>
-            </figure>
-            <figure class="screen-figure">
-              <button class="screen-btn" type="button" aria-label="Zoom iPhone Duo Article">
-                <img src="./assets/zh-light-duo-article.jpg" data-shot="duo-article" data-alt-zh="iPhone Duo 外屏阅读画布" data-alt-en="iPhone Duo cover display reading canvas" alt="iPhone Duo 外屏阅读" loading="lazy" />
-              </button>
-              <figcaption class="screen-caption">
-                <span data-i18n="zh">外屏 · 阅读画布</span>
-                <span data-i18n="en">Cover Display · Reading</span>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
+    <section class="container appearance" id="themes">
+      <div>
+        <h2 data-i18n="zh">晴釉与星夜</h2><h2 data-i18n="en">Alabaster &amp; Obsidian</h2>
+        <p data-i18n="zh">日间用温白底色读代码，夜晚切换深色查看图表。Panora 1.0 可选浅色、深色或跟随系统，阅读字号也能单独调节。</p>
+        <p data-i18n="en">Read code on warm white by day and review diagrams on a dark canvas at night. Choose light, dark or system appearance, then set your preferred text size.</p>
+        <button class="preview-mode"><span data-i18n="zh">切换页面外观</span><span data-i18n="en">Switch page appearance</span> ⇄</button>
+      </div>
+      <div class="pair">
+        <button class="shot"><img data-fixed="light" data-shot="iphone-article" loading="lazy" width="1320" height="2868" alt=""></button>
+        <button class="shot"><img data-fixed="dark" data-shot="iphone-article" loading="lazy" width="1320" height="2868" alt=""></button>
       </div>
     </section>
-
-    <!-- Pillar 5: 多种颜色主题风格 -->
-    <section id="themes" class="section section-grouped">
-      <div class="container">
-        <div class="section-head">
-          <h2>
-            <span data-i18n="zh">多种颜色主题风格</span>
-            <span data-i18n="en">Curated dual-mode themes.</span>
-          </h2>
-        </div>
-
-        <div class="theme-showcase">
-          <div>
-            <div class="theme-list" role="group" aria-label="Theme palettes">
-              <button class="theme-option" type="button" data-theme-pick="alabaster" aria-pressed="true">
-                <span class="theme-option-left">
-                  <span class="swatch-group" aria-hidden="true">
-                    <span class="swatch" style="background:#F7F6F2"></span>
-                    <span class="swatch" style="background:#4155DA"></span>
-                    <span class="swatch" style="background:#0C0E15"></span>
-                    <span class="swatch" style="background:#7D8DFF"></span>
-                  </span>
-                  <span>
-                    <span class="theme-name" data-i18n="zh">晴釉与星夜</span>
-                    <span class="theme-name" data-i18n="en">Alabaster &amp; Obsidian</span>
-                  </span>
-                </span>
-                <span class="theme-desc">
-                  <span data-i18n="zh">默认主配色</span>
-                  <span data-i18n="en">Primary</span>
-                </span>
-              </button>
-
-              <button class="theme-option" type="button" data-theme-pick="forest" aria-pressed="false">
-                <span class="theme-option-left">
-                  <span class="swatch-group" aria-hidden="true">
-                    <span class="swatch" style="background:#DDE7DF"></span>
-                    <span class="swatch" style="background:#58B04B"></span>
-                    <span class="swatch" style="background:#080808"></span>
-                    <span class="swatch" style="background:#47C86D"></span>
-                  </span>
-                  <span>
-                    <span class="theme-name" data-i18n="zh">森雾与夜</span>
-                    <span class="theme-name" data-i18n="en">Forest &amp; Obsidian</span>
-                  </span>
-                </span>
-                <span class="theme-desc">
-                  <span data-i18n="zh">辅助风格</span>
-                  <span data-i18n="en">Auxiliary</span>
-                </span>
-              </button>
-
-              <button class="theme-option" type="button" data-theme-pick="glacier" aria-pressed="false">
-                <span class="theme-option-left">
-                  <span class="swatch-group" aria-hidden="true">
-                    <span class="swatch" style="background:#F0F1F6"></span>
-                    <span class="swatch" style="background:#FDAA2A"></span>
-                    <span class="swatch" style="background:#263844"></span>
-                    <span class="swatch" style="background:#F2743A"></span>
-                  </span>
-                  <span>
-                    <span class="theme-name" data-i18n="zh">冰川与暮光</span>
-                    <span class="theme-name" data-i18n="en">Glacier &amp; Dusk</span>
-                  </span>
-                </span>
-                <span class="theme-desc">
-                  <span data-i18n="zh">辅助风格</span>
-                  <span data-i18n="en">Auxiliary</span>
-                </span>
-              </button>
-
-              <button class="theme-option" type="button" data-theme-pick="swiss" aria-pressed="false">
-                <span class="theme-option-left">
-                  <span class="swatch-group" aria-hidden="true">
-                    <span class="swatch" style="background:#EBECEE"></span>
-                    <span class="swatch" style="background:#D71019"></span>
-                    <span class="swatch" style="background:#0F0F0F"></span>
-                    <span class="swatch" style="background:#E1FD09"></span>
-                  </span>
-                  <span>
-                    <span class="theme-name" data-i18n="zh">霜绯与荧夜</span>
-                    <span class="theme-name" data-i18n="en">Swiss &amp; Volt</span>
-                  </span>
-                </span>
-                <span class="theme-desc">
-                  <span data-i18n="zh">辅助风格</span>
-                  <span data-i18n="en">Auxiliary</span>
-                </span>
-              </button>
-            </div>
-
-            <div id="theme-preview-card" class="theme-preview-card">
-              <div class="theme-preview-inner">
-                <span class="theme-preview-badge">默认主配色 · 晴釉与星夜</span>
-                <h4>温润瓷白钴靛 ⇄ 午夜黑曜石</h4>
-                <p>Panora 默认标志配色：白天明净克制，夜晚沉入深邃星夜黑曜石。</p>
-              </div>
-            </div>
-          </div>
-
-          <figure class="screen-figure" style="max-width: 340px; margin: 0 auto;">
-            <button class="screen-btn" type="button" aria-label="Zoom Panora Theme screenshot">
-              <img
-                id="theme-preview-shot"
-                src="./assets/zh-light-theme-alabaster.jpg"
-                alt="实机预览 · 晴釉与星夜（Alabaster & Obsidian）"
-                loading="lazy"
-              />
-            </button>
-            <figcaption id="theme-preview-caption" class="screen-caption">
-              晴釉与星夜（Alabaster &amp; Obsidian）
-            </figcaption>
-          </figure>
-        </div>
+    <section id="roadmap" class="container">
+      <h2><span data-i18n="zh">更多功能即将上线</span><span data-i18n="en">Coming to Panora</span></h2>
+      <div class="plans">
+        <article>
+          <svg viewBox="0 0 32 32"><circle cx="8" cy="6" r="3"/><circle cx="8" cy="26" r="3"/><circle cx="24" cy="6" r="3"/><path d="M8 9v14M24 9c0 12-16 4-16 14"/></svg>
+          <h3 data-i18n="zh">直连 GitHub</h3><h3 data-i18n="en">Open GitHub directly</h3>
+          <p data-i18n="zh">直接打开仓库，沿着项目目录浏览 README、技术方案和 AI 协作规范。</p>
+          <p data-i18n="en">Browse a repository and open its README, design docs and agent instructions directly from GitHub.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 32 32"><path d="M7 4h12l6 6v17H7zM19 4v7h6M12 16h8m-8 5h6"/></svg>
+          <h3 data-i18n="zh">更多文档格式</h3><h3 data-i18n="en">More file formats</h3>
+          <p data-i18n="zh">在 Markdown 和图片之外，逐步支持更多项目文件，在同一空间里查阅上下文。</p>
+          <p data-i18n="en">Read more project files alongside Markdown and images, without leaving your workspace.</p>
+        </article>
+        <article>
+          <div class="swatches" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <h3 data-i18n="zh">更多颜色主题</h3><h3 data-i18n="en">More color themes</h3>
+          <p data-i18n="zh">在浅色与深色外观基础上，增加不同风格的配色，让阅读和写作更合你的习惯。</p>
+          <p data-i18n="en">Choose from new color palettes beyond the current light and dark appearances.</p>
+        </article>
       </div>
     </section>
-
-    <!-- B: 更多功能即将上线 -->
-    <section id="roadmap" class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2>
-            <span data-i18n="zh">更多功能即将上线</span>
-            <span data-i18n="en">More coming soon.</span>
-          </h2>
-          <p>
-            <span data-i18n="zh">持续围绕 AI 时代移动端文档工作流演进，更多能力正在路上。</span>
-            <span data-i18n="en">Continuously evolving for mobile-first engineering and AI document workflows.</span>
-          </p>
-        </div>
-
-        <div class="bento">
-          <article class="card card-span-4">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </div>
-            <h3>
-              <span data-i18n="zh">直连打开 GitHub</span>
-              <span data-i18n="en">Open GitHub Directly</span>
-            </h3>
-            <p>
-              <span data-i18n="zh">直接挂载并浏览 GitHub 仓库，随时随地在移动端优雅阅读工程与 AI 项目的 Markdown 文档。</span>
-              <span data-i18n="en">Connect directly to GitHub repositories to browse and read project Markdown docs effortlessly on mobile.</span>
-            </p>
-          </article>
-
-          <article class="card card-span-4">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-            </div>
-            <h3>
-              <span data-i18n="zh">更多格式文档支持</span>
-              <span data-i18n="en">More Document Formats</span>
-            </h3>
-            <p>
-              <span data-i18n="zh">在深度打磨 Markdown 与图片体验的基础上，逐步扩展支持更多常见文档与代码文件格式。</span>
-              <span data-i18n="en">Expanding beyond Markdown and images to support additional document and code formats.</span>
-            </p>
-          </article>
-
-          <article class="card card-span-4">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            </div>
-            <h3>
-              <span data-i18n="zh">更多进阶能力</span>
-              <span data-i18n="en">And Much More</span>
-            </h3>
-            <p>
-              <span data-i18n="zh">更强大的长文导航、个性化工作空间与持续优化的移动端阅读体验，敬请期待。</span>
-              <span data-i18n="en">Smarter long-doc navigation, richer workspace workflows, and ongoing native refinements.</span>
-            </p>
-          </article>
-        </div>
+    <section class="container end">
+      <div>
+        <h2 data-i18n="zh">文稿留在你的文件夹里</h2><h2 data-i18n="en">Your files stay in your folders.</h2>
+        <p data-i18n="zh">无需注册，没有广告或跟踪。Panora 不收集你的数据。</p>
+        <p data-i18n="en">No account, ads or tracking. Panora collects no personal data.</p>
       </div>
+      <a href="./privacy.html"><span data-i18n="zh">阅读隐私政策</span><span data-i18n="en">Read the privacy policy</span> →</a>
     </section>
   </main>
-
-  <!-- Shared Commercial Footer -->
+  <dialog id="viewer" aria-labelledby="caption">
+    <button class="circle" aria-label="关闭 / Close" autofocus>×</button>
+    <img alt="">
+    <div class="viewer-tools">
+      <span id="caption"></span>
+      <a id="full-size" target="_blank" rel="noopener">
+        <span data-i18n="zh">查看全尺寸 ↗</span><span data-i18n="en">Full size ↗</span>
+      </a>
+    </div>
+  </dialog>
   <footer class="footer">
     <div class="container footer-inner">
       <div>© 2026 Panora. All rights reserved.</div>
@@ -537,13 +227,6 @@
       </div>
     </div>
   </footer>
-
-  <!-- Lightbox Modal -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" hidden>
-    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">×</button>
-    <img id="lightbox-img" src="" alt="" />
-  </div>
-
   <script src="./app.js"></script>
 </body>
 </html>
